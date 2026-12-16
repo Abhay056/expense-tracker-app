@@ -23,7 +23,7 @@ export default function IndexPage() {
             display: 'flex',
             justifyContent: 'center',
             alignItems: 'center',
-            background: 'linear-gradient(135deg, #036ff4 0%, #0b7e2e 100%)',
+            background: 'linear-gradient(135deg, rgb(87, 78, 213) 0%, #e1e4f0 50%, rgb(133, 176, 179) 100%)',
             zIndex: 9999,
           }}
         >

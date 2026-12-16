@@ -10,7 +10,7 @@ export default function Header() {
         <Link href="/">
           <div className={styles.wrap}>
             <img src="/logo.png" className={styles.logo} />
-            <h1 className={styles.text}>ExpenseTrak</h1>
+            <h1 className={styles.text1}>Expense</h1><h1 className={styles.text2}>Trak</h1>
           </div>
         </Link>
       </div>
@@ -23,7 +23,6 @@ export default function Header() {
         </ul>
       </nav>
       <div style={{ flex: 1, display: 'flex', justifyContent: 'flex-end', alignItems: 'center' }}>
-        {!user && <Link href="/login"><button className="button-secondary">Sign In</button></Link>}
         {user && (
           <div className={styles.userInfo}>
             <span>{user.email}</span>

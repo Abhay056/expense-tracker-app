@@ -79,7 +79,7 @@ export default function DashboardPage() {
       <main className={styles.main}>
         <div className={styles.dashboardContent}>
           <div className={styles.mainContent}>              
-            <h2 style={{color: '#fff', fontSize: '3rem'}}>Dashboard</h2>
+            <h2 style={{ color: 'var(--color-text-primary)', fontSize: '2.25rem', fontWeight: 700, margin: '0 0 1rem 0' }}>Dashboard</h2>
             <div className={styles.toolbar}>
               <button type="button" className={styles.btn} onClick={() => openModal()}>
                 + Add Expense
